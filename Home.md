@@ -6,8 +6,8 @@ The project has also a software component, to achieve similar flexibility in the
 
 Contents:
 
-Dobiss Parasitic One Wire Protocol
-Hardware setup
-CAN bus configuration
-Software configuration
-Home Assistant integration
+* Dobiss Parasitic One Wire Protocol
+* Hardware setup
+* CAN bus configuration
+* Software configuration
+* Home Assistant integration
