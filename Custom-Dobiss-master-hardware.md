@@ -5,7 +5,8 @@ This solution to replace the master of this Dobiss lighting switch bus consists 
 * A 1k Ohm resistor
 * A SH-C30A DSD TECH USB to CAN Bus Adapter
 
-  The Pi Pico handles the low level communication. It generates the reset pulse and requests the unique ID if a presence pulse is detected. THe unique ID is communicated to the Pi 5 by using serial over USB.
+  
+The Pi Pico handles the low level communication. It generates the reset pulse and requests the unique ID if a presence pulse is detected. THe unique ID is communicated to the Pi 5 by using serial over USB.
 
 The Pi 5 acts as powersupply and processes the messages which are sent on the bus.
   
