@@ -7,7 +7,7 @@ The project has also a software component, to achieve similar flexibility in the
 Contents:
 
 * [Dobiss Parasitic One Wire Protocol](https://github.com/wriswith/domotics_master/wiki/Dobiss-Parasitic-One-Wire-Protocol)
-* Hardware setup
+* [Hardware setup](https://github.com/wriswith/domotics_master/wiki/Custom-Dobiss-master-hardware)
 * CAN bus configuration
 * Software configuration
 * Home Assistant integration
