@@ -23,3 +23,30 @@ This class is used to bundle all relevant information provided by the One Wire R
 
 ## SwitchEvent
 This class represents an event assosciated with a lightings switch. It can be a button has just been pressed, one that is being held down or one that has just been released.
+
+# Configuration files
+The configuration files are bundled in the module/folder config.
+
+## dobiss_entity_config.py
+The file dobiss_entity_config.py mainly holds the information to create the different DobissEntity objects.
+### DOBISS_LIGHTS_CONFIG
+This dict contains an entry for every lighting output of the system. The key of the dict is the name of the Entity, which needs to be unique across all Entity objects of all types. Every entry contains:
+* The module number of the physical Dobiss module onto which the lighting point is connected.
+* The number of the output on that module.
+* The type of output it is (dimmable or not)
+* The value "ha_type", currently not used, but will be used to generate the necessary Home Assistant config.
+* (Optional) Maximum Brightness: A maximum that can be used for dimmable leds that do not become brighter after a certain brightness value within Dobiss.
+* (Optional) Minimum Brightness: A minimum for lights that cut off below a certain brightness value.
+
+### DOBISS_SHADES_CONFIG
+This dict contains an entry for every electric shade. The dict contains the information of the ouput entities used to control the up and down movement of the shades.
+
+### DOBISS_SCENES_CONFIG
+This dict contains an entry for every scene that should be available in the system. A scene consists of a list of tuples, where every tuple contains the necessary information to create an EntityAction that will be triggered upon activation the scene.
+
+### DOBISS_MODULES
+This dict is used to create the objects representing the physical modules. The key of the dict is the module_number, as it is configured in the Dobiss software. This key is used within the CAN bus messages. The attributes are:
+* module_number: Identical to the key of the dict.
+* type: Dimmer outputs or not.
+* id: The arbitration ID used for the CAN bus protocol.
+* nr_response_messages: The number of messages the module uses to communicate the status of all its outputs.
