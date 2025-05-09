@@ -6,7 +6,7 @@ This solution to replace the master of this Dobiss lighting switch bus consists 
 * A SH-C30A DSD TECH USB to CAN Bus Adapter
 
   
-The Pi Pico handles the low level communication. It generates the reset pulse and requests the unique ID if a presence pulse is detected. The unique ID is received and communicated to the Pi 5 by using serial over USB.
+The Pi Pico handles the low level communication. It generates the reset pulse and requests the unique ID if a presence pulse is detected. The unique ID is received and communicated to the Pi 5 by UART.
 
 The Pi 5 acts as power supply and processes the messages which are sent on the bus.
   
@@ -15,3 +15,11 @@ The Pi 5 acts as power supply and processes the messages which are sent on the b
   The high side of the logic level shifter is connected to the 5V pin (pin 2) and a ground pin of the Pi 5. Finally a high side pin (B4) is connected to the data wire of the bus (D).
 
   The bus itself (the D wire) is connected to the 5V pin with a 1K Ohm pullup resistor.
+
+# Raspberry Pi Pico
+![board overview anotated](https://github.com/user-attachments/assets/0d1452bb-8a7d-4500-955d-1ed341222095)
+The Adafruit Permaboard shows the Raspberry Pi Pico, Logic Level Shifter and connections to other components.
+A. This is the screw terminal for the 5V side of the board. It powers both the Raspberry Pi pico on pins 38 & 39, powers the high side of the logic level shifter and to the One Wire Buses using the pull up connectors. The screw terminal is connected to pins 4 & 6 of the Raspberry Pi 5.
+
+B. These pins connect to pins 1 & 2 of the Pi Pico which is the UART interface. It connects to the pins 8 & 10 of the Raspberry Pi 5 and communicates the received circuit ids to the RPB 5.
+
