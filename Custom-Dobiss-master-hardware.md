@@ -19,7 +19,13 @@ The Pi 5 acts as power supply and processes the messages which are sent on the b
 # Raspberry Pi Pico
 ![board overview anotated](https://github.com/user-attachments/assets/0d1452bb-8a7d-4500-955d-1ed341222095)
 The Adafruit Permaboard shows the Raspberry Pi Pico, Logic Level Shifter and connections to other components.
+
 A. This is the screw terminal for the 5V side of the board. It powers both the Raspberry Pi pico on pins 38 & 39, powers the high side of the logic level shifter and to the One Wire Buses using the pull up connectors. The screw terminal is connected to pins 4 & 6 of the Raspberry Pi 5.
 
 B. These pins connect to pins 1 & 2 of the Pi Pico which is the UART interface. It connects to the pins 8 & 10 of the Raspberry Pi 5 and communicates the received circuit ids to the RPB 5.
 
+C. This is the screw terminal for the 3.3V side of the board. It powers the low side of the logic level shifter. The screw terminal is connected to pins 1 & 9 of the Raspberry Pi 5.
+
+D. These wires are connected to the data wire side of the UTP cable going to the lighting switches. (This wire is connected to the terminal 'D' in the original Dobiss Module. Do not connect the bus to both the Dobiss Module and the microcontroller!)
+
+E. These wires are connected to the ground wire of the UTP cable going to the lighting switches. (This wire is connected to the terminal 'M' in the original Dobiss Module. Do not connect the bus to both the Dobiss Module and the microcontroller!)
