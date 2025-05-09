@@ -9,5 +9,5 @@ Contents:
 * [Dobiss Parasitic One Wire Protocol](https://github.com/wriswith/domotics_master/wiki/Dobiss-Parasitic-One-Wire-Protocol)
 * [Hardware setup](https://github.com/wriswith/domotics_master/wiki/Custom-Dobiss-master-hardware)
 * [CAN bus configuration](https://github.com/wriswith/domotics_master/wiki/CAN-bus-configuration)
-* Software configuration
+* [Software configuration](https://github.com/wriswith/domotics_master/wiki/Software-configuration)
 * Home Assistant integration (Todo)
