@@ -10,4 +10,4 @@ Contents:
 * [Hardware setup](https://github.com/wriswith/domotics_master/wiki/Custom-Dobiss-master-hardware)
 * [CAN bus configuration](https://github.com/wriswith/domotics_master/wiki/CAN-bus-configuration)
 * [Software configuration](https://github.com/wriswith/domotics_master/wiki/Software-configuration)
-* Home Assistant integration (Todo)
+* [Home Assistant integration](https://github.com/wriswith/domotics_master/wiki/Home-Assistant-integration)
